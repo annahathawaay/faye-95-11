@@ -1,0 +1,275 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 229, 194);
+
+
+    font-family: sans-serif;
+    background-color: #fcf6ed; 
+    background-image: url(bg2.jpg); 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+.top-header {
+    background-image: url("Sustainable Development Goals.jpg");     
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+    height: 60vh;              
+    width: 100%;
+    
+    text-align: center;
+    color: #ffffff;
+}
+
+--! Bagian untuk tombol navigasi !--
+.topnav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    background-color: rgb(255, 153, 127);
+}
+
+.topnav a {
+    background-color: transparent; 
+    border: none;
+    padding: 0;
+    display: inline-block;
+}
+
+.topnav a img {
+    height: 130px;\
+    width: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.topnav a:hover img {
+    transform: scale(1.08);
+}
+
+
+.topnav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    background-color: rgb(255, 176, 127);
+    flex-wrap: wrap; 
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown > a {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    display: inline-block;
+}
+
+.dropdown > a img {
+    height: 130px;
+    width: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.dropdown > a:hover img {
+    transform: scale(1.08);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;        
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffe8d6;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    color: #333333;
+    padding: 10px 14px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: transparent;
+}
+
+.dropdown-content a:hover {
+    background-color: #e0f7fa;
+    color: #793400;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'matcha', 'Trebuchet MS', sans-serif;
+    background-color: #f4ece1;
+    background-image: url('background-farm.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #3d3d3d;
+}
+
+.top-header {
+    width: 100%;
+    height: 150px;
+    background-image: url('header-banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.topnav {
+    background-color: #fcf9f2;
+    border-bottom: 3px solid #e0d5c1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.topnav a img {
+    height: 45px;
+    width: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.topnav a:hover img {
+    transform: scale(1.08);
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fcf9f2;
+    min-width: 210px;
+    border: 2px solid #e0d5c1;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 200;
+    padding: 5px 0;
+}
+
+.dropdown-content a {
+    color: #6b4423;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    font-size: 0.85rem;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #f4ece1;
+    color: #8d5b4c;
+    font-weight: bold;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
+
+.about-box {
+    text-align: center; 
+    max-width: 100px; 
+    margin: 0 auto;
+}
+
+.about-intro {
+    font-size: 1.05rem;
+    color: #6b4423;
+    font-style: italic;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.about-photo-container {
+    margin-bottom: 25px;
+     width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #e0d5c1;
+    background-color: #fcf9f2;
+    padding: 4px;
+}
+
+.about-biodata {
+    background-color: #fcf9f2;
+    border: 2px dashed #e0d5c1;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin: 0 auto 25px auto;
+    max-width: 400px;
+    text-align: left; 
+}
+
+.about-biodata p {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+
+.about-story {
+    text-align: justify;
+    font-size: 0.95rem;
+    color: #3d3d3d;
+    line-height: 1.7;
+}
+
+.about-story p {
+    margin-bottom: 15px;
+}
